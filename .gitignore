@@ -1,0 +1,26 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+
+# Runtime, local projects, and editor state
+node_modules/
+*.log
+*.trace
+.DS_Store
+demo-project/
+work/
+tmp/
+.codely-cli/
+.com-unity-codely.json
+.idea/
+.vscode/
+
+# Generated packages
+*.zip
+coverage/
